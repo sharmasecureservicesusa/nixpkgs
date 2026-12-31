@@ -1,12 +1,6 @@
 name: "Build Nixpkgs manual"
 
-on:
-  pull_request_target:
-    branches:
-      - master
-    paths:
-      - 'doc/**'
-
+on: workflow_dispatch
 jobs:
   nixpkgs:
     runs-on: ubuntu-latest
