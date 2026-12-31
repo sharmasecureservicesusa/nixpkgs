@@ -1,12 +1,6 @@
 name: "Build NixOS manual"
 
-on:
-  pull_request_target:
-    branches:
-      - master
-    paths:
-      - 'nixos/**'
-
+on: workflow_dispatch
 jobs:
   nixos:
     runs-on: ubuntu-latest
