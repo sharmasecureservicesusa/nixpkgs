@@ -1,9 +1,6 @@
 name: "clear pending status"
 
-on:
-  check_suite:
-    types: [ completed ]
-
+on: workflow_dispatch
 jobs:
   action:
     runs-on: ubuntu-latest
