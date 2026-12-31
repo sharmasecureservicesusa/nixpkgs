@@ -1,8 +1,6 @@
 name: "set pending status"
 
-on:
-  pull_request_target:
-
+on: workflow_dispatch
 jobs:
   action:
     runs-on: ubuntu-latest
